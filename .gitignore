@@ -1,0 +1,46 @@
+# Python / Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data & Models (only the published measurements are versioned)
+data/*
+!data/measurements.csv
+*.pt
+*.safetensors
+
+# Logs & Execution Artifacts
+*.log
+var/
+
+# Results & Figures (Keep only .gitkeep)
+results/raw/*
+!results/raw/.gitkeep
+results/figures/*
+!results/figures/.gitkeep
+results/figs/*
+!results/figs/.gitkeep
+figs_old/
+
+# Documentation
+docs/*
+!docs/paper/
+docs/paper/*
+!docs/paper/numbers.json
+skills/
+web/
+
+
+_stamps/
+
+.pytest_cache
+
+
+
+# saida dos scripts de fundo (scripts/bg)
+logs.txt
