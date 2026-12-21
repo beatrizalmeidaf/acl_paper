@@ -5,8 +5,7 @@
     python scripts/download_datasets.py --only gsm8k mmlu_en
 
 O CSV do MMLU PT-BR nao vem daqui: ele e versionado a mao em GLOD_DATA/mmlu_PT-BR.csv.
-Falha de cota de disco e reportada por dataset e nao aborta os outros (foi o que
-aconteceu com o c4 e o humaneval na DGX).
+A disk-quota failure is reported per dataset and does not abort the others.
 """
 from __future__ import annotations
 

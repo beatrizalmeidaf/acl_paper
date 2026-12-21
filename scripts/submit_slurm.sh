@@ -15,7 +15,7 @@ set -euo pipefail
 MODELS=${MODELS:-configs/models.txt}
 CORPORA=${CORPORA:-"mmlu_en wikitext gsm8k"}
 PROFILE=${PROFILE:-paper}
-CONCURRENT=${CONCURRENT:-2}      # QOS onejob = 2 jobs rodando por usuario
+CONCURRENT=${CONCURRENT:-2}      # array tasks running at once
 PARTITION=${PARTITION:-gpu}
 TIME_LIMIT=${TIME_LIMIT:-24:00:00}
 DRY=0

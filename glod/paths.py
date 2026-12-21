@@ -1,8 +1,7 @@
 """Caminhos e nomes de referencia, num lugar so.
 
-Tudo e configuravel por variavel de ambiente, porque o mesmo codigo roda na DGX
-(resultados no disco local, cota de 500G no /raid) e dentro do container, onde os
-diretorios entram por volume:
+Everything is set by environment variables, so the same code runs on a GPU
+server and inside the container, where the directories are mounted as volumes:
 
     GLOD_RESULTS   raiz dos resultados do estudo de fidelidade (analysis/, corpora/, <ref>/)
     GLOD_RAW       raiz dos resultados da Fase 1 (results/raw), usada pelos pipelines legados

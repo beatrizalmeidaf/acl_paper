@@ -167,7 +167,7 @@ sweep-one:          ## a varredura completa de um modelo so, num corpus: make sw
 	scripts/run_corpus.sh --model $(MODEL) --corpus $(CORPUS) --device $(DEVICE) --profile $(PROFILE)
 
 # ---------------------------------------------------------------------- slurm
-# QOS deste cluster (onejob): 2 jobs rodando por usuario, entao o array vai com %2.
+# At most CONCURRENT array tasks run at once (set it to your scheduler's limit).
 CONCURRENT ?= 2
 PARTITION  ?= gpu
 

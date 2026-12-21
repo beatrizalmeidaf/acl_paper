@@ -2,7 +2,7 @@
 #
 #   docker build -f docker/Dockerfile -t glod:latest .
 #
-# O torch vem do indice cu128 (a DGX de origem roda CUDA 12.8, driver 580.x).
+# torch comes from the cu128 index (developed on CUDA 12.8).
 # Nada de pesos nem de resultados dentro da imagem: modelos e saidas entram por
 # volume (/hf_cache e /results), porque um checkpoint de 12B nao cabe em camada.
 FROM nvidia/cuda:12.8.0-cudnn-devel-ubuntu22.04

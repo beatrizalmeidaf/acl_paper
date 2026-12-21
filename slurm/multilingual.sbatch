@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Teste multilingue pre-registrado: uma tarefa do array por modelo (QOS onejob: 2 rodando por vez).
+# Teste multilingue pre-registrado: uma tarefa do array por modelo.
 #   sbatch slurm/multilingual.sbatch
 #SBATCH --job-name=glod-multi
 #SBATCH --partition=gpu

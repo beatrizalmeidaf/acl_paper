@@ -2,8 +2,7 @@
 # Um par (modelo, corpus) por tarefa do array. Submeta com scripts/submit_slurm.sh,
 # que monta o arquivo de pares e acerta o tamanho do array.
 #
-# A QOS `onejob` deste cluster permite 2 jobs rodando por usuario, entao o array vai
-# com %2: as tarefas restantes ficam na fila e entram sozinhas quando uma termina.
+# The array runs with %2: remaining tasks wait in the queue and start as others finish.
 #SBATCH --job-name=glod-sweep
 #SBATCH --partition=gpu
 #SBATCH --gres=gpu:1
